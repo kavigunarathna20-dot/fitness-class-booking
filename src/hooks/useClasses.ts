@@ -1,18 +1,15 @@
-import { useEffect, useState } from 'react';
-import { fetchClasses } from '../services/classService';
-import type { FitnessClass } from '../types/fitnessClass';
+import { useEffect } from 'react';
+import { useClassStore } from '../store/classStore';
 
 export function useClasses() {
-    const [classes, setClasses] = useState<FitnessClass[]>([]);
-    const [loading, setLoading] = useState(true);
-    const [error, setError] = useState<string | null>(null);
+    const classes = useClassStore((state) => state.classes);
+    const loading = useClassStore((state) => state.loading);
+    const error = useClassStore((state) => state.error);
+    const loadClasses = useClassStore((state) => state.loadClasses);
 
     useEffect(() => {
-        fetchClasses()
-            .then(setClasses)
-            .catch((err: Error) => setError(err.message))
-            .finally(() => setLoading(false));
-    }, []);
+        void loadClasses();
+    }, [loadClasses]);
 
     return { classes, loading, error };
 }
