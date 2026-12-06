@@ -6,6 +6,7 @@ import LoadingSpinner from '../components/LoadingSpinner';
 import StatusMessage from '../components/StatusMessage';
 import { useClasses } from '../hooks/useClasses';
 import { useClassStore } from '../store/classStore';
+import { useIsAuthenticated } from '../hooks/useIsAuthenticated';
 
 export default function ClassDetailPage() {
     const { id } = useParams();
@@ -20,6 +21,7 @@ export default function ClassDetailPage() {
     const [actionError, setActionError] = useState<string | null>(null);
 
     const flash = (location.state as { message?: string } | null)?.message;
+    const isAuthenticated = useIsAuthenticated();
 
     if (loading) return <LoadingSpinner />;
     if (error) return <ErrorMessage message={error} />;
@@ -77,13 +79,22 @@ export default function ClassDetailPage() {
 
             {actionError && <ErrorMessage message={actionError} />}
 
-            <button type="button" onClick={handleBooking} disabled={busy || (isFull && !fitnessClass.booked)}>
-                {fitnessClass.booked ? 'Cancel booking' : isFull ? 'Class full' : 'Book this class'}
-            </button>
-            <Link to={`/classes/${fitnessClass.id}/edit`}>Edit</Link>
-            <button type="button" onClick={() => setConfirmOpen(true)} disabled={busy}>
-                Delete
-            </button>
+            {isAuthenticated ? (
+                <>
+                    <button type="button" onClick={handleBooking} disabled={busy || (isFull && !fitnessClass.booked)}>
+                        {fitnessClass.booked ? 'Cancel booking' : isFull ? 'Class full' : 'Book this class'}
+                    </button>
+                    <Link to={`/classes/${fitnessClass.id}/edit`}>Edit</Link>
+                    <button type="button" onClick={() => setConfirmOpen(true)} disabled={busy}>
+                        Delete
+                    </button>
+                </>
+            ) : (
+                <p>
+                    <Link to="/login">Log in</Link> to book, edit or delete classes.
+                </p>
+            )}
+
             <Link to="/classes">Back to classes</Link>
 
             {confirmOpen && (
