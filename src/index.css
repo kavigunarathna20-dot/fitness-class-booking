@@ -1,0 +1,22 @@
+.form-field {
+    margin-bottom: 1rem;
+}
+
+.form-field label {
+    display: block;
+    margin-bottom: 0.25rem;
+}
+
+.field-error {
+    color: #b00020;
+    margin: 0.25rem 0 0;
+}
+
+[aria-invalid='true'] {
+    border: 2px solid #b00020;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}

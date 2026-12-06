@@ -1,6 +1,6 @@
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import ClassForm, { type ClassFormValues } from '../components/ClassForm';
-import ErrorMessage from '../components/ErrorMessage';
+import ClassForm from '../components/ClassForm';
+import type { ClassFormValues } from '../types/fitnessClass';import ErrorMessage from '../components/ErrorMessage';
 import LoadingSpinner from '../components/LoadingSpinner';
 import { useClasses } from '../hooks/useClasses';
 import { useClassStore } from '../store/classStore';

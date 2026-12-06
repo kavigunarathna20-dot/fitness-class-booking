@@ -11,3 +11,5 @@ export interface FitnessClass {
     level: 'Beginner' | 'Intermediate' | 'Advanced';
     booked: boolean;
 }
+export type ClassFormValues = Omit<FitnessClass, 'id' | 'enrolled' | 'booked'>;
+export type ClassFormErrors = Partial<Record<keyof ClassFormValues, string>>;

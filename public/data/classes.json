@@ -1,14 +1,169 @@
 [
-  { "id": 1, "name": "Morning Yoga Flow", "instructor": "Nimali Perera", "category": "Yoga", "day": "Monday", "time": "06:30", "durationMinutes": 60, "capacity": 20, "enrolled": 14, "level": "Beginner", "booked": false },
-  { "id": 2, "name": "HIIT Blast", "instructor": "Kasun Silva", "category": "HIIT", "day": "Monday", "time": "18:00", "durationMinutes": 45, "capacity": 15, "enrolled": 15, "level": "Advanced", "booked": false },
-  { "id": 3, "name": "Spin Cycle", "instructor": "Dilani Fernando", "category": "Cycling", "day": "Tuesday", "time": "07:00", "durationMinutes": 45, "capacity": 18, "enrolled": 10, "level": "Intermediate", "booked": true },
-  { "id": 4, "name": "Pilates Core", "instructor": "Nimali Perera", "category": "Pilates", "day": "Tuesday", "time": "17:30", "durationMinutes": 50, "capacity": 12, "enrolled": 9, "level": "Beginner", "booked": false },
-  { "id": 5, "name": "Strength Basics", "instructor": "Ruwan Jayasinghe", "category": "Strength", "day": "Wednesday", "time": "06:00", "durationMinutes": 60, "capacity": 16, "enrolled": 11, "level": "Beginner", "booked": false },
-  { "id": 6, "name": "Zumba Party", "instructor": "Dilani Fernando", "category": "Dance", "day": "Wednesday", "time": "19:00", "durationMinutes": 55, "capacity": 25, "enrolled": 22, "level": "Beginner", "booked": true },
-  { "id": 7, "name": "Boxing Fundamentals", "instructor": "Kasun Silva", "category": "Boxing", "day": "Thursday", "time": "18:30", "durationMinutes": 60, "capacity": 14, "enrolled": 8, "level": "Intermediate", "booked": false },
-  { "id": 8, "name": "Power Yoga", "instructor": "Nimali Perera", "category": "Yoga", "day": "Thursday", "time": "07:00", "durationMinutes": 60, "capacity": 20, "enrolled": 17, "level": "Advanced", "booked": false },
-  { "id": 9, "name": "Total Body Circuit", "instructor": "Ruwan Jayasinghe", "category": "Strength", "day": "Friday", "time": "17:00", "durationMinutes": 45, "capacity": 20, "enrolled": 12, "level": "Intermediate", "booked": false },
-  { "id": 10, "name": "Weekend Stretch", "instructor": "Nimali Perera", "category": "Yoga", "day": "Saturday", "time": "09:00", "durationMinutes": 40, "capacity": 25, "enrolled": 13, "level": "Beginner", "booked": false },
-  { "id": 11, "name": "Saturday Spin", "instructor": "Dilani Fernando", "category": "Cycling", "day": "Saturday", "time": "10:00", "durationMinutes": 50, "capacity": 18, "enrolled": 18, "level": "Advanced", "booked": false },
-  { "id": 12, "name": "Family Fun Fitness", "instructor": "Ruwan Jayasinghe", "category": "Dance", "day": "Sunday", "time": "16:00", "durationMinutes": 45, "capacity": 30, "enrolled": 19, "level": "Beginner", "booked": false }
+  {
+    "id": 1,
+    "name": "Morning Yoga Flow",
+    "instructor": "Nimali Perera",
+    "category": "Yoga",
+    "day": "Monday",
+    "time": "06:30",
+    "durationMinutes": 60,
+    "capacity": 20,
+    "enrolled": 14,
+    "level": "Beginner",
+    "booked": false
+  },
+
+  {
+    "id": 2,
+    "name": "HIIT Blast",
+    "instructor": "Kasun Silva",
+    "category": "HIIT",
+    "day": "Monday",
+    "time": "18:00",
+    "durationMinutes": 45,
+    "capacity": 15,
+    "enrolled": 15,
+    "level": "Advanced",
+    "booked": false
+  },
+
+  {
+    "id": 3,
+    "name": "Spin Cycle",
+    "instructor": "Dilani Fernando",
+    "category": "Cycling",
+    "day": "Tuesday",
+    "time": "07:00",
+    "durationMinutes": 45,
+    "capacity": 18,
+    "enrolled": 10,
+    "level": "Intermediate",
+    "booked": true
+  },
+
+  {
+    "id": 4,
+    "name": "Pilates Core",
+    "instructor": "Nimali Perera",
+    "category": "Pilates",
+    "day": "Tuesday",
+    "time": "17:30",
+    "durationMinutes": 50,
+    "capacity": 12,
+    "enrolled": 9,
+    "level": "Beginner",
+    "booked": false
+  },
+
+  {
+    "id": 5,
+    "name": "Strength Basics",
+    "instructor": "Ruwan Jayasinghe",
+    "category": "Strength",
+    "day": "Wednesday",
+    "time": "06:00",
+    "durationMinutes": 60,
+    "capacity": 16,
+    "enrolled": 11,
+    "level": "Beginner",
+    "booked": false
+  },
+
+  {
+    "id": 6,
+    "name": "Zumba Party",
+    "instructor": "Dilani Fernando",
+    "category": "Dance",
+    "day": "Wednesday",
+    "time": "19:00",
+    "durationMinutes": 55,
+    "capacity": 25,
+    "enrolled": 22,
+    "level": "Beginner",
+    "booked": true
+  },
+
+  {
+    "id": 7,
+    "name": "Boxing Fundamentals",
+    "instructor": "Kasun Silva",
+    "category": "Boxing",
+    "day": "Thursday",
+    "time": "18:30",
+    "durationMinutes": 60,
+    "capacity": 14,
+    "enrolled": 8,
+    "level": "Intermediate",
+    "booked": false
+  },
+
+  {
+    "id": 8,
+    "name": "Power Yoga",
+    "instructor": "Nimali Perera",
+    "category": "Yoga",
+    "day": "Thursday",
+    "time": "07:00",
+    "durationMinutes": 60,
+    "capacity": 20,
+    "enrolled": 17,
+    "level": "Advanced",
+    "booked": false
+  },
+
+  {
+    "id": 9,
+    "name": "Total Body Circuit",
+    "instructor": "Ruwan Jayasinghe",
+    "category": "Strength",
+    "day": "Friday",
+    "time": "17:00",
+    "durationMinutes": 45,
+    "capacity": 20,
+    "enrolled": 12,
+    "level": "Intermediate",
+    "booked": false
+  },
+
+  {
+    "id": 10,
+    "name": "Weekend Stretch",
+    "instructor": "Nimali Perera",
+    "category": "Yoga",
+    "day": "Saturday",
+    "time": "09:00",
+    "durationMinutes": 40,
+    "capacity": 25,
+    "enrolled": 13,
+    "level": "Beginner",
+    "booked": false
+  },
+
+  {
+    "id": 11,
+    "name": "Saturday Spin",
+    "instructor": "Dilani Fernando",
+    "category": "Cycling",
+    "day": "Saturday",
+    "time": "10:00",
+    "durationMinutes": 50,
+    "capacity": 18,
+    "enrolled": 18,
+    "level": "Advanced",
+    "booked": false
+  },
+
+  {
+    "id": 12,
+    "name": "Family Fun Fitness",
+    "instructor": "Ruwan Jayasinghe",
+    "category": "Dance",
+    "day": "Sunday",
+    "time": "16:00",
+    "durationMinutes": 45,
+    "capacity": 30,
+    "enrolled": 19,
+    "level": "Beginner",
+    "booked": false
+  }
 ]
