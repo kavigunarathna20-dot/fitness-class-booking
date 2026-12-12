@@ -15,13 +15,16 @@ export default function Layout() {
 
     return (
         <>
-            <header>
-                <nav aria-label="Main navigation">
+            <a className="skip-link" href="#main-content">
+                Skip to main content
+            </a>
+            <header className="site-header">
+                <nav className="site-nav" aria-label="Main navigation">
                     <NavLink to="/">Home</NavLink>
                     <NavLink to="/classes">Classes</NavLink>
                     {isAuthenticated ? (
                         <>
-                            <span>Signed in as {username}</span>
+                            <span className="nav-user">Signed in as {username}</span>
                             <button type="button" onClick={handleLogout}>
                                 Logout
                             </button>
@@ -31,10 +34,10 @@ export default function Layout() {
                     )}
                 </nav>
             </header>
-            <main>
+            <main id="main-content" tabIndex={-1}>
                 <Outlet />
             </main>
-            <footer>
+            <footer className="site-footer">
                 <p>Fitness Class Booking</p>
             </footer>
         </>

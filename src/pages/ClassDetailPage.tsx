@@ -80,15 +80,17 @@ export default function ClassDetailPage() {
             {actionError && <ErrorMessage message={actionError} />}
 
             {isAuthenticated ? (
-                <>
+                <div className="button-row">
                     <button type="button" onClick={handleBooking} disabled={busy || (isFull && !fitnessClass.booked)}>
                         {fitnessClass.booked ? 'Cancel booking' : isFull ? 'Class full' : 'Book this class'}
                     </button>
-                    <Link to={`/classes/${fitnessClass.id}/edit`}>Edit</Link>
-                    <button type="button" onClick={() => setConfirmOpen(true)} disabled={busy}>
+                    <Link to={`/classes/${fitnessClass.id}/edit`} className="button-link button-secondary">
+                        Edit
+                    </Link>
+                    <button type="button" className="button-danger" onClick={() => setConfirmOpen(true)} disabled={busy}>
                         Delete
                     </button>
-                </>
+                </div>
             ) : (
                 <p>
                     <Link to="/login">Log in</Link> to book, edit or delete classes.

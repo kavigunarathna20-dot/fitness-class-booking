@@ -121,10 +121,11 @@ export default function ClassForm({ initialValues, submitLabel, onSubmit }: Clas
             </FormField>
 
             {submitError && <p role="alert" className="field-error">{submitError}</p>}
-
-            <button type="submit" disabled={!isValid || submitting}>
-                {submitting ? 'Saving...' : submitLabel}
-            </button>
+            <div className="button-row">
+                <button type="submit" disabled={!isValid || submitting}>
+                    {submitting ? 'Saving...' : submitLabel}
+                </button>
+            </div>
             {!isValid && <p>Fix the highlighted fields to enable this button.</p>}
         </form>
     );

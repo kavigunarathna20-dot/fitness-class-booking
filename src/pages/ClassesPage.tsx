@@ -18,12 +18,16 @@ export default function ClassesPage() {
             <h1>Classes</h1>
             {flash && <StatusMessage message={flash} />}
             <p>Note: changes are kept only while the page is open and are lost when you refresh.</p>
-            <Link to="/classes/new">Add a new class</Link>
+            <Link to="/classes/new" className="button-link">Add a new class</Link>
             {classes.length === 0 ? (
                 <p>No classes available. Add one to get started.</p>
             ) : (
-                classes.map((c) => <ClassCard key={c.id} fitnessClass={c} />)
-            )}
+            <div className="class-grid">
+                {classes.map((c) => (
+                    <ClassCard key={c.id} fitnessClass={c} />
+                ))}
+            </div>
+                )}
         </section>
     );
 }

@@ -13,9 +13,11 @@ export default function HomePage() {
             <h2>Featured classes</h2>
             {loading && <LoadingSpinner />}
             {error && <ErrorMessage message={error} />}
-            {classes.slice(0, 3).map((c) => (
-                <ClassCard key={c.id} fitnessClass={c} />
-            ))}
+            <div className="class-grid">
+                {classes.slice(0, 3).map((c) => (
+                    <ClassCard key={c.id} fitnessClass={c} />
+                ))}
+            </div>
         </section>
     );
 }
