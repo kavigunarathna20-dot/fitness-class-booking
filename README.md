@@ -1,32 +1,16 @@
-# React + TypeScript + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
-
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+# Fitness Class Booking
+A responsive single page application for browsing, booking and managing fitness classes. Built with React, TypeScript and Vite for the Advanced Client-Side Development coursework.
+- Live site: [https://kavigunarathna20-dot.github.io/fitness-class-booking/]
+- Repository: [https://github.com/kavigunarathna20-dot/fitness-class-booking/]
+- Domain: Fitness Class Booking
+## Features
+- Browse all classes, view a class detail page and see sports left
+- Create, edit and delete classes
+- Book and cancel a booking
+- Simulated login with a token, protected routes and logout
+- Form validation with field-level error messages and a disabled submit button while invalid
+- Loading, error and empty states for data fetching
+- Responsive layout tested at about 375px and 1280px
+- Accessibility: semantic HTML, lables on every input, skip link, visible keyboard focus, accessible dialog
+- 18 unit and componenr tests with Vites and React Testing Library
+- Automatic test, build and deploy to GitHub Pages with GitHub Actions
